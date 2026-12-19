@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.DS_Store
+
+_backup_2026-12-16
+Claude outputs
